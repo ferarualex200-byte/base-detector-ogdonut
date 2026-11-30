@@ -102,7 +102,7 @@ public class LightFinder extends Module {
         boolean found = false;
         int bx = chunk.getPos().getStartX(), bz = chunk.getPos().getStartZ();
         int lo = Math.max(minY.get(), mc.world.getBottomY());
-        int hi = Math.min(maxY.get(), mc.world.getTopY() - 1);
+       int hi = Math.min(maxY.get(), mc.world.getBottomY() + mc.world.getHeight() - 1);
         BlockPos.Mutable pos = new BlockPos.Mutable();
 
         for (int x = 0; x < 16; x++) {
