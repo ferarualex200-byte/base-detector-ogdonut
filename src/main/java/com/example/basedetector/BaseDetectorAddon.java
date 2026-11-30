@@ -1,7 +1,9 @@
 package com.example.basedetector;
+
 import com.example.basedetector.modules.BaseDetector;
-import meteordevelopment.meteorclient.addons.MeteorAddon;
+import com.example.basedetector.modules.LightFinder;
 import com.example.basedetector.modules.SpawnerDetector;
+import meteordevelopment.meteorclient.addons.MeteorAddon;
 import meteordevelopment.meteorclient.systems.modules.Category;
 import meteordevelopment.meteorclient.systems.modules.Modules;
 
@@ -12,6 +14,7 @@ public class BaseDetectorAddon extends MeteorAddon {
     public void onInitialize() {
         Modules.get().add(new BaseDetector());
         Modules.get().add(new SpawnerDetector());
+        Modules.get().add(new LightFinder());
     }
 
     @Override
