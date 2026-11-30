@@ -1,4 +1,4 @@
-package com.example.addon.modules; // change to your addon's package
+package com.example.basedetector.modules;
 
 import meteordevelopment.meteorclient.events.world.TickEvent;
 import meteordevelopment.meteorclient.settings.*;
